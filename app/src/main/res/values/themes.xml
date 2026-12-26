@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Edith" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#060810</item>
+        <item name="android:statusBarColor">#060810</item>
+        <item name="android:navigationBarColor">#060810</item>
+    </style>
+</resources>

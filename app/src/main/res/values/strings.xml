@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">E.D.I.T.H</string>
+    <string name="tile_label">Ask EDITH</string>
+    <string name="accessibility_description">Lets E.D.I.T.H press buttons and switches for you by voice: send WhatsApp messages, turn Wi-Fi and Bluetooth on or off, and go Home or Back. It only acts on your voice commands.</string>
+</resources>
